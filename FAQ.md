@@ -1,10 +1,14 @@
 **Note:** This page was adapted from the [original FAQ wiki page][1] on Google Code.
 
+# ImageMagick
+
 I am using [ImageMagick][2] and below is a list of the commands I have used to create the different "new" icons.
 
     C:\Git\famfamfam>"C:\Program Files\ImageMagick\convert.exe" --version
     Version: ImageMagick 6.5.6-6 2009-09-28 Q16 OpenMP http://www.imagemagick.org
     Copyright: Copyright (C) 1999-2009 ImageMagick Studio LLC
+
+## Commands
 
 Create the "bullet" files (caution: this replaces the original file):
 
