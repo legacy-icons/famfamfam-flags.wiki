@@ -1,3 +1,10 @@
+# Sections
+
+- [Download](#download)
+  - [GitHub Releases](#github-releases)
+  - [Dependency Management](#dependency-management)
+- [Build](#build)
+
 # Download
 
 ## GitHub Releases
