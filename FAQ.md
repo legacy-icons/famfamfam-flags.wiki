@@ -1,5 +1,10 @@
 **Note:** This page was adapted from the [original FAQ wiki page][1] on Google Code.
 
+# Sections
+
+- [ImageMagick](#imagemagick)
+  - [Commands](#commands)
+
 # ImageMagick
 
 I am using [ImageMagick][2] and below is a list of the commands I have used to create the different "new" icons.
