@@ -1,3 +1,4 @@
-Welcome to the famfamfam-flags wiki!
+### Getting Started
 
-Please view the [[FAQ page|FAQ]] for questions.
+- [[Installation]]
+- [[FAQ]]
