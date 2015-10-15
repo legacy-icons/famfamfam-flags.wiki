@@ -1,4 +1,4 @@
 ### Getting Started
 
-- [Installation](../Installation)
+- [Installation](wiki/Installation)
 - [[FAQ]]
