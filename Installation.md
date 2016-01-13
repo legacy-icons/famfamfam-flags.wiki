@@ -27,6 +27,11 @@ Just run the following on the CLI (provided your CLI is directed to your work di
 
     composer require t1st3/famfamfam-flags
 
+### Nuget
+
+    Install-Package famfamfam-flags
+
+
 # Build
 
 We use [Gulp][2] to build the project, so if you want to re-build or customize this project, you'll need Gulp.
